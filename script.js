@@ -45,7 +45,6 @@ onValue(ref(db, "messages"), (snapshot) => {
         <td>${data.topic}</td>
         <td>${consultantFull}</td>
         <td>${data.thematicDirection}</td>
-        <td>${data.software}</td>
       </tr>
     `;
 
